@@ -146,7 +146,6 @@
    "STX",
    "SUZ",
    "TAL",
-   "TECH",
    "TECK",
    "TEL",
    "TEVA",
@@ -171,7 +170,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-03"
+  "at": "2026-12-04"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -213,6 +212,7 @@
    "CASH",
    "CEPO",
    "CHCI",
+   "CHE",
    "CHKP",
    "CHRD",
    "CIG",
@@ -368,7 +368,6 @@
    "STLD",
    "STRL",
    "TDC",
-   "TGLS",
    "TJX",
    "TORO",
    "TOYO",
@@ -378,7 +377,6 @@
    "UFPI",
    "UG",
    "UL",
-   "ULTA",
    "VALE",
    "VALU",
    "VC",
@@ -402,7 +400,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-03"
+  "at": "2026-12-04"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -518,8 +516,8 @@
    "COP",
    "CPA",
    "CRC",
+   "CRM",
    "CROX",
-   "CRTO",
    "CRUS",
    "CTBI",
    "CTRE",
@@ -567,6 +565,7 @@
    "EVCM",
    "EVER",
    "EWBC",
+   "EXE",
    "EXEL",
    "EXR",
    "EZPW",
@@ -587,9 +586,7 @@
    "FOR",
    "FRME",
    "FRSH",
-   "FSBC",
    "FSLR",
-   "FSUN",
    "FUTU",
    "G",
    "GABC",
@@ -628,7 +625,6 @@
    "HOPE",
    "HOS",
    "HP",
-   "HPK",
    "HRMY",
    "HSBC",
    "HST",
@@ -672,7 +668,6 @@
    "KYIV",
    "L",
    "LCII",
-   "LEA",
    "LKFN",
    "LKQ",
    "LNTH",
@@ -712,7 +707,6 @@
    "NNN",
    "NOV",
    "NTB",
-   "NTCT",
    "NTES",
    "NTRS",
    "NTST",
@@ -854,7 +848,6 @@
    "UGP",
    "UMBF",
    "UPBD",
-   "UPWK",
    "UVE",
    "UVSP",
    "V",
@@ -870,6 +863,7 @@
    "VOYA",
    "VSNT",
    "VVX",
+   "WABC",
    "WAFD",
    "WB",
    "WDS",
@@ -898,6 +892,6 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-03"
+  "at": "2026-12-04"
  }
 }
