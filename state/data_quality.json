@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T18:05:10.204Z",
+ "built": "2026-12-08T21:31:06.629Z",
  "companies": 5183,
  "checks": {
   "op_income": {
@@ -28,9 +28,9 @@
   },
   "eps": {
    "label": "EPS matches reported EPS",
-   "ok": 3602,
+   "ok": 3601,
    "warn": 420,
-   "fail": 458,
+   "fail": 459,
    "na": 703,
    "pctOk": 80.4
   },
@@ -160,8 +160,8 @@
     "ROP 2023 gap -646100 tag 646100",
     "FDS 2024 gap -265200 tag 265200",
     "SBFM 2021 gap -672 tag 672",
-    "EVO 2020 gap -69272 tag 69252",
-    "AMBO 2021 gap -2273 tag 2273"
+    "AMBO 2021 gap -2273 tag 2273",
+    "PAYC 2023 gap -199000 tag 199000"
    ]
   },
   {
@@ -208,8 +208,8 @@
     "VNDA 2023 gap -20291 tag 20291",
     "EQ 2024 gap 818 tag -818",
     "NXTT 2023 gap -4388 tag 4388",
-    "VESI 2024 gap -2492 tag 2492",
-    "FVN 2025 gap -2461 tag 2461"
+    "WTG 2025 gap -1392 tag 1392",
+    "VESI 2024 gap -2492 tag 2492"
    ]
   },
   {
@@ -282,14 +282,14 @@
    "companies": 11,
    "sameSign": 0,
    "examples": [
-    "BBVA 2023 gap -13463856 tag 13463856",
+    "BBVA 2023 gap -13508611 tag 13508611",
     "BBAR 2022 gap -227457 tag 227457",
     "TLK 2022 gap -2552000 tag 2552000",
     "GGAL 2022 gap -291473 tag 291473",
     "BMA 2022 gap -1172196 tag 1172196",
     "VLRS 2022 gap -43689 tag 43689",
-    "GLDG 2021 gap -76357 tag 76357",
-    "IFS 2022 gap -623845 tag 623845"
+    "GLDG 2021 gap -76248 tag 76248",
+    "IFS 2022 gap -626878 tag 626878"
    ]
   },
   {
@@ -300,12 +300,12 @@
    "examples": [
     "COTY 2024 gap 93600 tag 93600",
     "INGR 2021 gap 71000 tag 71000",
-    "GDS 2021 gap 60822 tag 60822",
-    "GIPR 2022 gap 5790 tag 5790",
+    "GDS 2021 gap 60620 tag 60620",
     "NREF 2023 gap 89471 tag 89471",
-    "VOYG 2024 gap 32431 tag 32431",
     "DFH 2024 gap 21451 tag 21451",
-    "FLYX 2023 gap -35525 tag -35525"
+    "FLYX 2023 gap -35525 tag -35525",
+    "GIPR 2022 gap 5790 tag 5790",
+    "VOYG 2024 gap 32431 tag 32431"
    ]
   },
   {
@@ -321,7 +321,7 @@
     "NHP 2023 gap -13799 tag 13799",
     "FTAI 2023 gap -31795 tag 31795",
     "SRG 2025 gap -4900 tag 4900",
-    "FTS 2023 gap -47067 tag 47068"
+    "FTS 2023 gap -47000 tag 47001"
    ]
   },
   {
@@ -332,11 +332,11 @@
    "examples": [
     "CLX 2025 gap 811000 tag 810000",
     "AIMD 2021 gap -3886 tag -3889",
-    "NXDT 2023 gap 121837 tag -121860",
     "BLIN 2021 gap 6680 tag -6689",
     "AKTX 2022 gap -17730 tag -17748",
     "OUT 2025 gap 147000 tag 147000",
     "BDRY 2022 gap 33346 tag -33399",
+    "NXDT 2023 gap 121837 tag -121860",
     "TWG 2021 gap 11 tag -11"
    ]
   },
@@ -348,11 +348,11 @@
    "examples": [
     "AORT 2024 gap 2202 tag 2203",
     "EBAY 2022 gap 3789000 tag -3792000",
-    "CION 2025 gap -76243 tag -76344",
     "VFF 2023 gap 14143 tag 14137",
     "STG 2023 gap -10527 tag -10515",
     "MRBK 2023 gap -163626 tag 163637",
     "SKIN 2023 gap -37477 tag -37448",
+    "CION 2025 gap -76243 tag -76344",
     "LIEN 2022 gap -85040 tag 85275"
    ]
   },
@@ -394,11 +394,11 @@
    "examples": [
     "EGO 2023 gap -14195 tag 14195",
     "EXK 2023 gap -10951 tag 10951",
-    "GFS 2025 gap -48000 tag 48000",
-    "VZLA 2025 gap -11542 tag 11542",
     "DFSC 2019 gap 93 tag -93",
+    "GFS 2025 gap -48000 tag 48000",
+    "VZLA 2025 gap -11526 tag 11526",
     "SLMT 2020 gap -23 tag 23",
-    "TURB 2024 gap 552 tag -553"
+    "TURB 2024 gap 554 tag -554"
    ]
   },
   {
@@ -422,13 +422,13 @@
    "companies": 7,
    "sameSign": 0,
    "examples": [
-    "PAC 2020 gap 16722 tag -16722",
+    "PAC 2020 gap 16656 tag -16656",
     "GAU 2025 gap -5669 tag 5669",
     "GPRK 2023 gap 16820 tag -16820",
     "VLRS 2020 gap -13601 tag 13601",
-    "VALN 2023 gap -6036 tag 6037",
-    "ONON 2023 gap 130599 tag -130717",
-    "TBBB 2022 gap -13405 tag 13405"
+    "TBBB 2022 gap -13352 tag 13352",
+    "VALN 2023 gap -6056 tag 6057",
+    "ONON 2023 gap 130032 tag -130149"
    ]
   },
   {
@@ -454,8 +454,8 @@
     "UTMD 2025 gap -2828 tag 2824",
     "CBRE 2021 gap -569000 tag 568000",
     "OPHI 2023 gap -59993 tag 59993",
+    "MAAS 2023 gap 1286 tag 1286",
     "RVSN 2021 gap -2351 tag 2351",
-    "MAAS 2023 gap 1290 tag 1290",
     "CNM 2022 gap 51000 tag 51000"
    ]
   },
@@ -481,9 +481,9 @@
    "examples": [
     "GIL 2023 gap 79670 tag -79670",
     "EQNR 2021 gap 2080000 tag -2080000",
-    "NMG 2022 gap -5534 tag 5534",
+    "NMG 2022 gap -5526 tag 5526",
     "AMBP 2023 gap 147000 tag -147000",
-    "CDRO 2022 gap -13494 tag 13494",
+    "CDRO 2022 gap -13539 tag 13539",
     "BTDR 2022 gap 4181 tag -4181"
    ]
   },
@@ -507,7 +507,7 @@
    "companies": 5,
    "sameSign": 5,
    "examples": [
-    "CNI 2023 gap -336497 tag -336497",
+    "CNI 2023 gap -336018 tag -336018",
     "CL 2023 gap 360000 tag 360000",
     "PKOH 2021 gap -9700 tag -9700",
     "LMT 2022 gap 971000 tag 971000",
@@ -548,7 +548,7 @@
    "examples": [
     "DBD 2020 gap -94500 tag 94400",
     "DSGR 2023 gap 15509 tag 15516",
-    "AIFU 2024 gap 8906 tag 8915",
+    "AIFU 2024 gap 8876 tag 8886",
     "SLGL 2023 gap -800 tag 799",
     "SLVM 2022 gap -21000 tag 21000"
    ]
@@ -663,18 +663,18 @@
    "companies": 5,
    "sameSign": 1,
    "examples": [
-    "SIM 2024 gap -104242 tag 104242",
+    "SIM 2024 gap -103830 tag 103830",
     "PAM 2024 gap 121000 tag -121000",
-    "BSBR 2023 gap -424724 tag -424724",
-    "ABEV 2024 gap -813462 tag 813462",
-    "SNDL 2021 gap 5560 tag -5560"
+    "BSBR 2023 gap -424481 tag -424481",
+    "ABEV 2024 gap -812998 tag 812998",
+    "SNDL 2021 gap 5552 tag -5552"
    ]
   }
  ],
  "ratioPatterns": {
   "eps": {
    "1/10–0.55": {
-    "companies": 149,
+    "companies": 147,
     "examples": [
      "AIR ×0.453",
      "UAVS ×0.346",
@@ -713,7 +713,7 @@
     ]
    },
    "1.05–1.8": {
-    "companies": 260,
+    "companies": 261,
     "examples": [
      "ARTW ×1.07",
      "HRB ×1.05",
@@ -726,7 +726,7 @@
     ]
    },
    "0.55–0.95": {
-    "companies": 366,
+    "companies": 365,
     "examples": [
      "BRT ×0.924",
      "GCO ×0.748",
@@ -752,7 +752,7 @@
     ]
    },
    "10–500": {
-    "companies": 97,
+    "companies": 100,
     "examples": [
      "ONTO ×74.8",
      "DSS ×10.5",
@@ -1266,8 +1266,8 @@
   "MUFG: op_income",
   "MCD: eps",
   "BHP: eps",
-  "BA: op_income",
   "BBVA: op_income",
+  "BA: op_income",
   "PDD: eps",
   "MRSH: bs_balance",
   "AEM: eps",
@@ -1280,24 +1280,24 @@
   "D: eps, bs_balance",
   "DVN: bs_balance",
   "ROP: op_income",
-  "CARR: op_income",
   "VIK: eps",
-  "OKTA: eps",
-  "MLM: op_income",
+  "CARR: op_income",
   "TKO: bs_balance",
   "CHT: eps",
+  "MLM: op_income",
   "ALC: eps",
-  "UMC: eps",
+  "OKTA: eps",
   "NTAP: op_income",
+  "UMC: eps",
   "ROIV: op_income",
-  "NBIS: bs_balance",
   "PUK: eps",
   "PBA: op_income",
-  "MSTR: bs_balance",
   "CQP: eps",
+  "MSTR: bs_balance",
+  "NBIS: bs_balance",
   "HUBB: bs_balance",
-  "PFG: bs_balance",
   "SMMT: op_income",
+  "PFG: bs_balance",
   "RF: op_income",
   "WIT: eps"
  ],

@@ -170,7 +170,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-05"
+  "at": "2026-12-08"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -212,7 +212,6 @@
    "CASH",
    "CEPO",
    "CHCI",
-   "CHE",
    "CHKP",
    "CHRD",
    "CIG",
@@ -244,6 +243,7 @@
    "FHI",
    "FIEE",
    "FIVE",
+   "FIX",
    "FIZZ",
    "G",
    "GCT",
@@ -368,6 +368,7 @@
    "STLD",
    "STRL",
    "TDC",
+   "TGLS",
    "TJX",
    "TORO",
    "TOYO",
@@ -383,6 +384,7 @@
    "VCIG",
    "VCTR",
    "VEON",
+   "VINP",
    "VLO",
    "WDC",
    "WSM",
@@ -400,7 +402,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-05"
+  "at": "2026-12-08"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -518,6 +520,7 @@
    "CRC",
    "CRM",
    "CROX",
+   "CRTO",
    "CRUS",
    "CTBI",
    "CTRE",
@@ -552,6 +555,7 @@
    "EMBJ",
    "EMR",
    "ENIC",
+   "ENS",
    "ENSG",
    "EOG",
    "EPAM",
@@ -567,7 +571,6 @@
    "EWBC",
    "EXE",
    "EXEL",
-   "EXR",
    "EZPW",
    "F",
    "FAF",
@@ -582,6 +585,7 @@
    "FITB",
    "FLOC",
    "FMBH",
+   "FNB",
    "FNF",
    "FOR",
    "FRME",
@@ -590,6 +594,7 @@
    "FUTU",
    "G",
    "GABC",
+   "GAP",
    "GBCI",
    "GCT",
    "GGAL",
@@ -599,6 +604,7 @@
    "GLIBA",
    "GLOB",
    "GM",
+   "GMAB",
    "GMED",
    "GNL",
    "GNTX",
@@ -659,6 +665,7 @@
    "KEY",
    "KFY",
    "KGC",
+   "KIM",
    "KMPR",
    "KNSL",
    "KNX",
@@ -668,6 +675,7 @@
    "KYIV",
    "L",
    "LCII",
+   "LEA",
    "LKFN",
    "LKQ",
    "LNTH",
@@ -680,7 +688,6 @@
    "LYFT",
    "LZB",
    "M",
-   "MAT",
    "MBLY",
    "MCRI",
    "MD",
@@ -712,6 +719,7 @@
    "NTST",
    "NU",
    "NUTX",
+   "NVDA",
    "NVO",
    "NWG",
    "NXT",
@@ -753,6 +761,7 @@
    "PRI",
    "PRIM",
    "PRK",
+   "PRM",
    "PRU",
    "PTEN",
    "PVH",
@@ -806,9 +815,8 @@
    "SNEX",
    "SNN",
    "SNX",
-   "SPB",
    "SRCE",
-   "SSRM",
+   "STBA",
    "STRA",
    "STT",
    "SVM",
@@ -836,6 +844,7 @@
    "TRMK",
    "TRV",
    "TS",
+   "TTAM",
    "TTD",
    "TTE",
    "UBER",
@@ -847,6 +856,7 @@
    "UGP",
    "UMBF",
    "UPBD",
+   "UPWK",
    "UVE",
    "UVSP",
    "V",
@@ -891,6 +901,6 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-05"
+  "at": "2026-12-08"
  }
 }
