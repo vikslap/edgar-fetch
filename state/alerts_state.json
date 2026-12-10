@@ -68,7 +68,9 @@
    "ESLT",
    "FICO",
    "FIVE",
+   "FIVN",
    "FRPT",
+   "FRSH",
    "FTDR",
    "FTI",
    "GD",
@@ -132,6 +134,7 @@
    "RCL",
    "RELX",
    "RL",
+   "RLX",
    "RNG",
    "ROK",
    "SAM",
@@ -170,7 +173,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-08"
+  "at": "2026-12-10"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -368,7 +371,6 @@
    "STLD",
    "STRL",
    "TDC",
-   "TGLS",
    "TJX",
    "TORO",
    "TOYO",
@@ -402,7 +404,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-08"
+  "at": "2026-12-10"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -541,7 +543,6 @@
    "DLO",
    "DMC",
    "DOCS",
-   "DOX",
    "DRH",
    "DUOL",
    "DVN",
@@ -592,7 +593,6 @@
    "FRSH",
    "FSLR",
    "FUTU",
-   "G",
    "GABC",
    "GAP",
    "GBCI",
@@ -642,7 +642,6 @@
    "ICLR",
    "IDCC",
    "IFS",
-   "IGIC",
    "IIPR",
    "IMAX",
    "IMO",
@@ -656,6 +655,7 @@
    "INVX",
    "IPAR",
    "IRT",
+   "ITRN",
    "IVZ",
    "JLL",
    "JOE",
@@ -806,6 +806,7 @@
    "SIGI",
    "SKM",
    "SKWD",
+   "SKY",
    "SKYW",
    "SLDE",
    "SM",
@@ -816,6 +817,7 @@
    "SNN",
    "SNX",
    "SRCE",
+   "SSRM",
    "STBA",
    "STRA",
    "STT",
@@ -897,10 +899,9 @@
    "ZD",
    "ZGN",
    "ZIM",
-   "ZM",
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-08"
+  "at": "2026-12-10"
  }
 }
