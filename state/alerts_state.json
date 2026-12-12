@@ -45,6 +45,7 @@
    "CHEF",
    "CNM",
    "CNQ",
+   "COO",
    "CRUS",
    "CSTM",
    "CTAS",
@@ -170,7 +171,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-11"
+  "at": "2026-12-12"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -406,7 +407,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-11"
+  "at": "2026-12-12"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -469,6 +470,7 @@
    "BHF",
    "BILI",
    "BILL",
+   "BIRK",
    "BKE",
    "BKU",
    "BL",
@@ -919,6 +921,6 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-11"
+  "at": "2026-12-12"
  }
 }
