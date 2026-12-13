@@ -40,7 +40,7 @@
  },
  "MSFT": {
   "total": 160,
-  "rank": 253,
+  "rank": 250,
   "sections": {
    "Industry": 35,
    "Fundamental": 45,
@@ -79,7 +79,7 @@
  },
  "NVDA": {
   "total": 98,
-  "rank": 1038,
+  "rank": 1036,
   "sections": {
    "Industry": 20,
    "Fundamental": 33,
@@ -118,7 +118,7 @@
  },
  "GOOGL": {
   "total": 113,
-  "rank": 834,
+  "rank": 830,
   "sections": {
    "Industry": 30,
    "Fundamental": 28,
@@ -157,7 +157,7 @@
  },
  "AMZN": {
   "total": 160,
-  "rank": 258,
+  "rank": 256,
   "sections": {
    "Industry": 40,
    "Fundamental": 45,
@@ -196,7 +196,7 @@
  },
  "META": {
   "total": 153,
-  "rank": 329,
+  "rank": 328,
   "sections": {
    "Industry": 30,
    "Fundamental": 38,
@@ -235,7 +235,7 @@
  },
  "WMT": {
   "total": 168,
-  "rank": 196,
+  "rank": 194,
   "sections": {
    "Industry": 25,
    "Fundamental": 38,
@@ -313,7 +313,7 @@
  },
  "KO": {
   "total": 155,
-  "rank": 290,
+  "rank": 287,
   "sections": {
    "Industry": 10,
    "Fundamental": 35,
@@ -391,7 +391,7 @@
  },
  "XOM": {
   "total": 105,
-  "rank": 957,
+  "rank": 956,
   "sections": {
    "Industry": 15,
    "Fundamental": 35,
@@ -430,7 +430,7 @@
  },
  "TSLA": {
   "total": 60,
-  "rank": 1793,
+  "rank": 1791,
   "sections": {
    "Industry": 10,
    "Fundamental": 20,
@@ -469,7 +469,7 @@
  },
  "NFLX": {
   "total": 110,
-  "rank": 856,
+  "rank": 852,
   "sections": {
    "Industry": 35,
    "Fundamental": 35,
@@ -508,7 +508,7 @@
  },
  "JNJ": {
   "total": 133,
-  "rank": 546,
+  "rank": 541,
   "sections": {
    "Industry": 15,
    "Fundamental": 18,

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T02:37:22.774Z",
+ "built": "2026-12-13T01:18:21.838Z",
  "companies": 5184,
  "checks": {
   "op_income": {
@@ -28,9 +28,9 @@
   },
   "eps": {
    "label": "EPS matches reported EPS",
-   "ok": 3599,
+   "ok": 3600,
    "warn": 424,
-   "fail": 458,
+   "fail": 457,
    "na": 703,
    "pctOk": 80.3
   },
@@ -60,19 +60,19 @@
   },
   "shares": {
    "label": "Share count has no big jumps",
-   "ok": 3826,
-   "warn": 1182,
+   "ok": 3825,
+   "warn": 1183,
    "fail": 0,
    "na": 176,
    "pctOk": 76.4
   },
   "coverage": {
    "label": "Key lines reported every year",
-   "ok": 4429,
-   "warn": 755,
+   "ok": 4430,
+   "warn": 754,
    "fail": 0,
    "na": 0,
-   "pctOk": 85.4
+   "pctOk": 85.5
   },
   "splits": {
    "label": "Stock splits adjusted",
@@ -300,7 +300,7 @@
    "examples": [
     "COTY 2024 gap 93600 tag 93600",
     "INGR 2021 gap 71000 tag 71000",
-    "GDS 2021 gap 60580 tag 60580",
+    "GDS 2021 gap 60660 tag 60660",
     "NREF 2023 gap 89471 tag 89471",
     "DFH 2024 gap 21451 tag 21451",
     "FLYX 2023 gap -35525 tag -35525",
@@ -428,7 +428,7 @@
     "VLRS 2020 gap -13601 tag 13601",
     "TBBB 2022 gap -13379 tag 13379",
     "VALN 2023 gap -6014 tag 6015",
-    "ONON 2023 gap 128963 tag -129079"
+    "ONON 2023 gap 129041 tag -129157"
    ]
   },
   {
@@ -454,7 +454,7 @@
     "UTMD 2025 gap -2828 tag 2824",
     "CBRE 2021 gap -569000 tag 568000",
     "OPHI 2023 gap -59993 tag 59993",
-    "MAAS 2023 gap 1285 tag 1285",
+    "MAAS 2023 gap 1287 tag 1287",
     "RVSN 2021 gap -2351 tag 2351",
     "CNM 2022 gap 51000 tag 51000"
    ]
@@ -548,7 +548,7 @@
    "examples": [
     "DBD 2020 gap -94500 tag 94400",
     "DSGR 2023 gap 15509 tag 15516",
-    "AIFU 2024 gap 8870 tag 8880",
+    "AIFU 2024 gap 8882 tag 8892",
     "SLGL 2023 gap -800 tag 799",
     "SLVM 2022 gap -21000 tag 21000"
    ]
@@ -780,16 +780,16 @@
   },
   "shares": {
    "1.8–10": {
-    "companies": 682,
+    "companies": 683,
     "examples": [
      "AP ×1.92",
      "FWDI ×8.00",
      "JOB ×2.87",
      "IFF ×2.13",
+     "LEE ×2.66",
      "LNC ×1.95",
      "SLNH ×5.69",
-     "BSIN ×5.49",
-     "WWW ×1.99"
+     "BSIN ×5.49"
     ]
    },
    "1/10–0.55": {
