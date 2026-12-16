@@ -1,42 +1,42 @@
 {
- "built": "2026-12-13T01:18:21.838Z",
- "companies": 5184,
+ "built": "2026-12-16T04:28:17.774Z",
+ "companies": 5169,
  "checks": {
   "op_income": {
    "label": "Operating profit matches reported operating income",
-   "ok": 4000,
+   "ok": 3991,
    "warn": 0,
-   "fail": 293,
-   "na": 891,
+   "fail": 292,
+   "na": 886,
    "pctOk": 93.2
   },
   "unplaced": {
    "label": "Little left unplaced between operating profit and pre-tax profit",
-   "ok": 2954,
-   "warn": 2230,
+   "ok": 2946,
+   "warn": 2223,
    "fail": 0,
    "na": 0,
    "pctOk": 57
   },
   "net_profit": {
    "label": "Net profit = pre-tax − tax ± discontinued ops − minority share",
-   "ok": 4594,
-   "warn": 590,
+   "ok": 4583,
+   "warn": 586,
    "fail": 0,
    "na": 0,
-   "pctOk": 88.6
+   "pctOk": 88.7
   },
   "eps": {
    "label": "EPS matches reported EPS",
-   "ok": 3600,
+   "ok": 3582,
    "warn": 424,
-   "fail": 457,
+   "fail": 460,
    "na": 703,
-   "pctOk": 80.3
+   "pctOk": 80.2
   },
   "bs_balance": {
    "label": "Balance sheet balances (Assets = Liabilities + Temporary equity + Equity)",
-   "ok": 4982,
+   "ok": 4967,
    "warn": 0,
    "fail": 120,
    "na": 82,
@@ -44,7 +44,7 @@
   },
   "bs_parts": {
    "label": "Listed balance-sheet lines fit inside their totals",
-   "ok": 5002,
+   "ok": 4987,
    "warn": 182,
    "fail": 0,
    "na": 0,
@@ -52,31 +52,31 @@
   },
   "cash": {
    "label": "Cash flows explain the change in cash",
-   "ok": 3362,
-   "warn": 1459,
+   "ok": 3355,
+   "warn": 1450,
    "fail": 0,
-   "na": 363,
-   "pctOk": 69.7
+   "na": 364,
+   "pctOk": 69.8
   },
   "shares": {
    "label": "Share count has no big jumps",
-   "ok": 3825,
-   "warn": 1183,
+   "ok": 3812,
+   "warn": 1180,
    "fail": 0,
-   "na": 176,
+   "na": 177,
    "pctOk": 76.4
   },
   "coverage": {
    "label": "Key lines reported every year",
-   "ok": 4430,
-   "warn": 754,
+   "ok": 4417,
+   "warn": 752,
    "fail": 0,
    "na": 0,
    "pctOk": 85.5
   },
   "splits": {
    "label": "Stock splits adjusted",
-   "ok": 1574,
+   "ok": 1568,
    "warn": 0,
    "fail": 0,
    "na": 0,
@@ -245,22 +245,6 @@
    ]
   },
   {
-   "check": "unplaced",
-   "tag": "BenefitsLossesAndExpenses",
-   "companies": 11,
-   "sameSign": 11,
-   "examples": [
-    "CIA 2023 gap 214506 tag 214506",
-    "RLI 2024 gap 1336502 tag 1337964",
-    "UFCS 2023 gap 1131923 tag 1135188",
-    "UVE 2025 gap 1354424 tag 1354424",
-    "AMSF 2023 gap 229176 tag 229476",
-    "PFG 2023 gap 12927000 tag 12927000",
-    "SAFT 2024 gap 1027517 tag 1030151",
-    "GLRE 2024 gap 652461 tag 652461"
-   ]
-  },
-  {
    "check": "net_profit",
    "tag": "InterestExpenseNonoperating",
    "companies": 11,
@@ -282,14 +266,14 @@
    "companies": 11,
    "sameSign": 0,
    "examples": [
-    "BBVA 2023 gap -13415371 tag 13415371",
+    "BBVA 2023 gap -13358184 tag 13358184",
     "BBAR 2022 gap -227457 tag 227457",
     "TLK 2022 gap -2552000 tag 2552000",
     "GGAL 2022 gap -291473 tag 291473",
     "BMA 2022 gap -1172196 tag 1172196",
     "VLRS 2022 gap -43689 tag 43689",
-    "GLDG 2021 gap -75574 tag 75574",
-    "IFS 2022 gap -626228 tag 626228"
+    "GLDG 2021 gap -75270 tag 75270",
+    "IFS 2022 gap -623412 tag 623412"
    ]
   },
   {
@@ -300,7 +284,7 @@
    "examples": [
     "COTY 2024 gap 93600 tag 93600",
     "INGR 2021 gap 71000 tag 71000",
-    "GDS 2021 gap 60660 tag 60660",
+    "GDS 2021 gap 60337 tag 60337",
     "NREF 2023 gap 89471 tag 89471",
     "DFH 2024 gap 21451 tag 21451",
     "FLYX 2023 gap -35525 tag -35525",
@@ -309,19 +293,19 @@
    ]
   },
   {
-   "check": "net_profit",
-   "tag": "DividendsPreferredStock",
-   "companies": 9,
-   "sameSign": 0,
+   "check": "unplaced",
+   "tag": "BenefitsLossesAndExpenses",
+   "companies": 10,
+   "sameSign": 10,
    "examples": [
-    "TFC 2023 gap -361000 tag 361000",
-    "IVZ 2023 gap -236800 tag 236800",
-    "PCG 2025 gap -110000 tag 110000",
-    "ESOA 2021 gap -284 tag 284",
-    "NHP 2023 gap -13799 tag 13799",
-    "FTAI 2023 gap -31795 tag 31795",
-    "SRG 2025 gap -4900 tag 4900",
-    "FTS 2023 gap -46585 tag 46585"
+    "CIA 2023 gap 214506 tag 214506",
+    "RLI 2024 gap 1336502 tag 1337964",
+    "UFCS 2023 gap 1131923 tag 1135188",
+    "UVE 2025 gap 1354424 tag 1354424",
+    "AMSF 2023 gap 229176 tag 229476",
+    "PFG 2023 gap 12927000 tag 12927000",
+    "SAFT 2024 gap 1027517 tag 1030151",
+    "GLRE 2024 gap 652461 tag 652461"
    ]
   },
   {
@@ -338,6 +322,22 @@
     "BDRY 2022 gap 33346 tag -33399",
     "NXDT 2023 gap 121837 tag -121860",
     "TWG 2021 gap 11 tag -11"
+   ]
+  },
+  {
+   "check": "net_profit",
+   "tag": "DividendsPreferredStock",
+   "companies": 8,
+   "sameSign": 0,
+   "examples": [
+    "TFC 2023 gap -361000 tag 361000",
+    "IVZ 2023 gap -236800 tag 236800",
+    "PCG 2025 gap -110000 tag 110000",
+    "NHP 2023 gap -13799 tag 13799",
+    "FTAI 2023 gap -31795 tag 31795",
+    "SRG 2025 gap -4900 tag 4900",
+    "FTS 2023 gap -46397 tag 46398",
+    "FIP 2023 gap -62400 tag 62400"
    ]
   },
   {
@@ -396,9 +396,9 @@
     "EXK 2023 gap -10951 tag 10951",
     "DFSC 2019 gap 92 tag -92",
     "GFS 2025 gap -48000 tag 48000",
-    "VZLA 2025 gap -11424 tag 11424",
+    "VZLA 2025 gap -11378 tag 11378",
     "SLMT 2020 gap -23 tag 23",
-    "TURB 2024 gap 550 tag -551"
+    "TURB 2024 gap 548 tag -548"
    ]
   },
   {
@@ -422,13 +422,13 @@
    "companies": 7,
    "sameSign": 0,
    "examples": [
-    "PAC 2020 gap 16689 tag -16689",
+    "PAC 2020 gap 16623 tag -16623",
     "GAU 2025 gap -5669 tag 5669",
     "GPRK 2023 gap 16820 tag -16820",
     "VLRS 2020 gap -13601 tag 13601",
-    "TBBB 2022 gap -13379 tag 13379",
-    "VALN 2023 gap -6014 tag 6015",
-    "ONON 2023 gap 129041 tag -129157"
+    "TBBB 2022 gap -13326 tag 13326",
+    "VALN 2023 gap -5988 tag 5989",
+    "ONON 2023 gap 127906 tag -128021"
    ]
   },
   {
@@ -454,7 +454,7 @@
     "UTMD 2025 gap -2828 tag 2824",
     "CBRE 2021 gap -569000 tag 568000",
     "OPHI 2023 gap -59993 tag 59993",
-    "MAAS 2023 gap 1287 tag 1287",
+    "MAAS 2023 gap 1280 tag 1280",
     "RVSN 2021 gap -2351 tag 2351",
     "CNM 2022 gap 51000 tag 51000"
    ]
@@ -481,9 +481,9 @@
    "examples": [
     "GIL 2023 gap 79670 tag -79670",
     "EQNR 2021 gap 2080000 tag -2080000",
-    "NMG 2022 gap -5477 tag 5477",
+    "NMG 2022 gap -5455 tag 5455",
     "AMBP 2023 gap 147000 tag -147000",
-    "CDRO 2022 gap -13446 tag 13446",
+    "CDRO 2022 gap -13388 tag 13388",
     "BTDR 2022 gap 4181 tag -4181"
    ]
   },
@@ -507,7 +507,7 @@
    "companies": 5,
    "sameSign": 5,
    "examples": [
-    "CNI 2023 gap -333049 tag -333049",
+    "CNI 2023 gap -331707 tag -331707",
     "CL 2023 gap 360000 tag 360000",
     "PKOH 2021 gap -9700 tag -9700",
     "LMT 2022 gap 971000 tag 971000",
@@ -538,19 +538,6 @@
     "ALSN 2022 gap 118000 tag 118000",
     "ST 2022 gap 86597 tag 86798",
     "ESAB 2024 gap 77045 tag 77113"
-   ]
-  },
-  {
-   "check": "cash",
-   "tag": "OperatingLeasePayments",
-   "companies": 5,
-   "sameSign": 2,
-   "examples": [
-    "DBD 2020 gap -94500 tag 94400",
-    "DSGR 2023 gap 15509 tag 15516",
-    "AIFU 2024 gap 8882 tag 8892",
-    "SLGL 2023 gap -800 tag 799",
-    "SLVM 2022 gap -21000 tag 21000"
    ]
   },
   {
@@ -663,18 +650,31 @@
    "companies": 5,
    "sameSign": 1,
    "examples": [
-    "SIM 2024 gap -104036 tag 104036",
+    "SIM 2024 gap -103624 tag 103624",
     "PAM 2024 gap 121000 tag -121000",
-    "BSBR 2023 gap -421816 tag -421816",
-    "ABEV 2024 gap -807894 tag 807894",
-    "SNDL 2021 gap 5503 tag -5503"
+    "BSBR 2023 gap -418909 tag -418909",
+    "ABEV 2024 gap -802325 tag 802325",
+    "SNDL 2021 gap 5480 tag -5480"
+   ]
+  },
+  {
+   "check": "net_profit",
+   "tag": "InterestExpenseDebt",
+   "companies": 5,
+   "sameSign": 5,
+   "examples": [
+    "ASTI 2021 gap 476 tag 476",
+    "CRBP 2021 gap 2709 tag 2709",
+    "TPTS 2022 gap 14794 tag 14794",
+    "MBIO 2022 gap 3359 tag 3359",
+    "PMN 2021 gap 416 tag 416"
    ]
   }
  ],
  "ratioPatterns": {
   "eps": {
    "1/10–0.55": {
-    "companies": 147,
+    "companies": 143,
     "examples": [
      "AIR ×0.453",
      "UAVS ×0.346",
@@ -687,7 +687,7 @@
     ]
    },
    ">500": {
-    "companies": 66,
+    "companies": 65,
     "examples": [
      "BKTI ×940",
      "ALLY ×1.00e+3",
@@ -700,7 +700,7 @@
     ]
    },
    "1.8–10": {
-    "companies": 178,
+    "companies": 182,
     "examples": [
      "AEM ×4.88",
      "DOMH ×4.87",
@@ -713,7 +713,7 @@
     ]
    },
    "1.05–1.8": {
-    "companies": 263,
+    "companies": 262,
     "examples": [
      "ARTW ×1.07",
      "HRB ×1.05",
@@ -726,7 +726,7 @@
     ]
    },
    "0.55–0.95": {
-    "companies": 366,
+    "companies": 365,
     "examples": [
      "BRT ×0.924",
      "GCO ×0.748",
@@ -752,7 +752,7 @@
     ]
    },
    "10–500": {
-    "companies": 101,
+    "companies": 105,
     "examples": [
      "ONTO ×74.8",
      "DSS ×10.5",
@@ -761,7 +761,7 @@
      "YHGJ ×10.0",
      "BTU ×57.6",
      "CHT ×10.2",
-     "NCTY ×301"
+     "NCTY ×255"
     ]
    },
    "1/500–1/10": {
@@ -780,7 +780,7 @@
   },
   "shares": {
    "1.8–10": {
-    "companies": 683,
+    "companies": 682,
     "examples": [
      "AP ×1.92",
      "FWDI ×8.00",
@@ -793,7 +793,7 @@
     ]
    },
    "1/10–0.55": {
-    "companies": 86,
+    "companies": 85,
     "examples": [
      "AAME ×0.400",
      "DOMH ×0.342",
@@ -802,11 +802,11 @@
      "DCO ×0.452",
      "GT ×0.399",
      "WY ×0.164",
-     "VAL ×0.380"
+     "CVSA ×0.187"
     ]
    },
    "10–500": {
-    "companies": 189,
+    "companies": 188,
     "examples": [
      "UAVS ×10.9",
      "USAU ×31.2",
@@ -861,19 +861,19 @@
  },
  "missingTags": {
   "st_investments": {
-   "companiesWithGaps": 4681,
+   "companiesWithGaps": 4667,
    "candidates": [
     [
      "ProceedsFromSaleAndMaturityOfMarketableSecurities",
-     472
+     471
     ],
     [
      "PaymentsToAcquireMarketableSecurities",
-     455
+     453
     ],
     [
      "PaymentsToAcquireShortTermInvestments",
-     328
+     325
     ],
     [
      "MarketableSecurities",
@@ -881,7 +881,7 @@
     ],
     [
      "ProceedsFromSaleOfShortTermInvestments",
-     196
+     194
     ],
     [
      "MarketableSecuritiesUnrealizedGainLoss",
@@ -890,28 +890,28 @@
    ]
   },
   "buybacks": {
-   "companiesWithGaps": 4121,
+   "companiesWithGaps": 4108,
    "candidates": []
   },
   "dividends": {
-   "companiesWithGaps": 3780,
+   "companiesWithGaps": 3768,
    "candidates": [
     [
      "PaymentsOfDividendsPreferredStockAndPreferenceStock",
-     204
+     203
     ],
     [
      "PaymentsOfDividendsMinorityInterest",
-     188
+     187
     ]
    ]
   },
   "lt_debt": {
-   "companiesWithGaps": 3664,
+   "companiesWithGaps": 3655,
    "candidates": [
     [
      "LongTermDebtCurrent",
-     213
+     211
     ],
     [
      "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
@@ -936,11 +936,11 @@
    ]
   },
   "inventory": {
-   "companiesWithGaps": 3529,
+   "companiesWithGaps": 3519,
    "candidates": [
     [
      "InventoryWriteDown",
-     216
+     215
     ],
     [
      "InventoryValuationReserves",
@@ -965,7 +965,7 @@
    ]
   },
   "rnd": {
-   "companiesWithGaps": 3070,
+   "companiesWithGaps": 3060,
    "candidates": [
     [
      "DeferredTaxAssetsInProcessResearchAndDevelopment",
@@ -976,12 +976,12 @@
      30
     ],
     [
-     "ResearchAndDevelopmentExpenseSoftwareExcludingAcquiredInProcessCost",
+     "EffectiveIncomeTaxRateReconciliationNondeductibleExpenseResearchAndDevelopment",
      23
     ],
     [
-     "EffectiveIncomeTaxRateReconciliationNondeductibleExpenseResearchAndDevelopment",
-     23
+     "ResearchAndDevelopmentExpenseSoftwareExcludingAcquiredInProcessCost",
+     22
     ],
     [
      "IncomeTaxReconciliationNondeductibleExpenseResearchAndDevelopment",
@@ -994,15 +994,15 @@
    ]
   },
   "receivables": {
-   "companiesWithGaps": 2983,
+   "companiesWithGaps": 2975,
    "candidates": [
     [
      "AllowanceForDoubtfulAccountsReceivableCurrent",
-     301
+     300
     ],
     [
      "FinancingReceivableRecordedInvestmentCurrent",
-     258
+     257
     ],
     [
      "OtherReceivablesNetCurrent",
@@ -1014,20 +1014,20 @@
     ],
     [
      "FinancingReceivableExcludingAccruedInterestYearTwoOriginatedFiscalYearBeforeCurrentFiscalYear",
-     163
+     162
     ],
     [
      "FinancingReceivableExcludingAccruedInterestYearFourOriginatedThreeYearsBeforeCurrentFiscalYear",
-     162
+     161
     ]
    ]
   },
   "cogs": {
-   "companiesWithGaps": 2693,
+   "companiesWithGaps": 2685,
    "candidates": [
     [
      "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
-     202
+     201
     ],
     [
      "CostOfGoodsAndServicesSoldDepreciationAndAmortization",
@@ -1039,7 +1039,7 @@
     ],
     [
      "CostOfGoodsAndServicesSoldDepreciation",
-     36
+     35
     ],
     [
      "CostOfServicesExcludingDepreciationDepletionAndAmortization",
@@ -1052,11 +1052,11 @@
    ]
   },
   "interest": {
-   "companiesWithGaps": 2287,
+   "companiesWithGaps": 2285,
    "candidates": [
     [
      "InterestExpenseOther",
-     126
+     125
     ],
     [
      "InterestExpenseRelatedParty",
@@ -1081,19 +1081,19 @@
    ]
   },
   "current_liabilities": {
-   "companiesWithGaps": 2041,
+   "companiesWithGaps": 2035,
    "candidates": []
   },
   "current_assets": {
-   "companiesWithGaps": 2026,
+   "companiesWithGaps": 2020,
    "candidates": []
   },
   "capex": {
-   "companiesWithGaps": 1546,
+   "companiesWithGaps": 1542,
    "candidates": []
   },
   "sbc": {
-   "companiesWithGaps": 1437,
+   "companiesWithGaps": 1436,
    "candidates": [
     [
      "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber",
@@ -1147,11 +1147,11 @@
    ]
   },
   "depreciation": {
-   "companiesWithGaps": 896,
+   "companiesWithGaps": 893,
    "candidates": [
     [
      "FiniteLivedIntangibleAssetsAccumulatedAmortization",
-     136
+     134
     ],
     [
      "DepreciationNonproduction",
@@ -1163,7 +1163,7 @@
     ],
     [
      "AdjustmentForAmortization",
-     46
+     45
     ],
     [
      "OtherDepreciationAndAmortization",
@@ -1176,7 +1176,7 @@
    ]
   },
   "shares_diluted": {
-   "companiesWithGaps": 890,
+   "companiesWithGaps": 889,
    "candidates": [
     [
      "WeightedAverageNumberDilutedSharesOutstandingAdjustment",
@@ -1184,7 +1184,7 @@
     ],
     [
      "WeightedAverageLimitedPartnershipUnitsOutstandingDiluted",
-     27
+     26
     ],
     [
      "WeightedAverageNumberOfLimitedPartnershipAndGeneralPartnershipUnitOutstandingBasicAndDiluted",
@@ -1197,7 +1197,7 @@
    ]
   },
   "sga": {
-   "companiesWithGaps": 844,
+   "companiesWithGaps": 840,
    "candidates": [
     [
      "OtherGeneralAndAdministrativeExpense",
@@ -1267,34 +1267,34 @@
   "MCD: eps",
   "BHP: eps",
   "BBVA: op_income",
-  "BA: op_income",
   "PDD: eps",
+  "BA: op_income",
   "MRSH: bs_balance",
   "AEM: eps",
   "E: bs_balance",
   "ARGX: op_income",
-  "BCS: op_income",
   "NTES: eps",
+  "BCS: op_income",
   "APD: op_income",
   "WPM: op_income",
   "D: eps, bs_balance",
   "DVN: bs_balance",
   "ROP: op_income",
-  "VIK: eps",
-  "CARR: op_income",
-  "CHT: eps",
   "TKO: bs_balance",
+  "VIK: eps",
+  "CHT: eps",
+  "CARR: op_income",
   "MLM: op_income",
   "ALC: eps",
   "OKTA: eps",
   "NTAP: op_income",
-  "UMC: eps",
   "ROIV: op_income",
-  "PBA: op_income",
+  "UMC: eps",
   "PUK: eps",
+  "PBA: op_income",
   "CQP: eps",
-  "MSTR: bs_balance",
   "NBIS: bs_balance",
+  "MSTR: bs_balance",
   "HUBB: bs_balance",
   "WIT: eps",
   "BEKE: eps",
