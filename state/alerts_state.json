@@ -96,6 +96,7 @@
    "JLL",
    "KBR",
    "KEP",
+   "KEYS",
    "KFY",
    "KGC",
    "KNSA",
@@ -174,7 +175,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-17"
+  "at": "2026-12-18"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -185,9 +186,9 @@
    "ADVB",
    "AFG",
    "AII",
-   "AIT",
    "ALH",
    "ALX",
+   "AMAT",
    "AMPY",
    "ANF",
    "AOS",
@@ -240,7 +241,6 @@
    "ESEA",
    "EVR",
    "EXE",
-   "EXPD",
    "FATN",
    "FGDL",
    "FHI",
@@ -257,12 +257,10 @@
    "GOOGL",
    "GRBK",
    "GSL",
-   "GTIM",
    "GVH",
    "HAFN",
    "HCC",
    "HERE",
-   "HOUR",
    "HRMY",
    "HTLM",
    "HXHX",
@@ -312,7 +310,6 @@
    "NBRG",
    "NEU",
    "NIVF",
-   "NSSC",
    "NTB",
    "NTNX",
    "NUE",
@@ -370,10 +367,10 @@
    "STLD",
    "STRL",
    "TDC",
+   "TGLS",
    "TJX",
    "TORO",
    "TOYO",
-   "TRI",
    "TRMD",
    "TROW",
    "UFPI",
@@ -404,7 +401,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-17"
+  "at": "2026-12-18"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -555,7 +552,6 @@
    "EG",
    "EMBJ",
    "EMR",
-   "ENSG",
    "EOG",
    "EPAM",
    "EPRT",
@@ -590,7 +586,6 @@
    "FMS",
    "FNB",
    "FNF",
-   "FOR",
    "FRME",
    "FRSH",
    "FSLR",
@@ -603,7 +598,6 @@
    "GIII",
    "GL",
    "GLBE",
-   "GLIBA",
    "GLOB",
    "GM",
    "GMAB",
@@ -652,7 +646,6 @@
    "INVX",
    "IPAR",
    "IRT",
-   "ITRN",
    "IVZ",
    "JLL",
    "JOE",
@@ -766,7 +759,6 @@
    "PRIM",
    "PRK",
    "PRU",
-   "PSX",
    "PTEN",
    "PVH",
    "PYPL",
@@ -775,7 +767,6 @@
    "QNST",
    "RBA",
    "RBCAA",
-   "RELY",
    "RES",
    "RF",
    "RGA",
@@ -821,7 +812,6 @@
    "SNY",
    "SONY",
    "SPB",
-   "SPSC",
    "SRCE",
    "SSB",
    "SSRM",
@@ -850,7 +840,6 @@
    "TRLV",
    "TRMK",
    "TRV",
-   "TS",
    "TTAM",
    "TTD",
    "TTE",
@@ -904,6 +893,6 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-17"
+  "at": "2026-12-18"
  }
 }

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T16:01:21.963Z",
+ "built": "2026-12-18T16:02:28.994Z",
  "listed": 6020,
  "rows": 5170,
  "failed": 713,
@@ -7,7 +7,7 @@
  "history": 6020,
  "factsSnaps": 5883,
  "companySnaps": 5883,
- "minutes": 14,
+ "minutes": 18,
  "dq": {
   "pctOk": {
    "op_income": 93.2,
@@ -35,8 +35,8 @@
   ],
   "notBuiltDiag": [],
   "test": {
-   "changes": 8,
-   "statusChanges": 1,
+   "changes": 0,
+   "statusChanges": 0,
    "mismatches": [],
    "notBuilt": 0
   }
