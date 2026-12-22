@@ -70,6 +70,7 @@
    "ESLT",
    "FICO",
    "FIVE",
+   "FIVN",
    "FRPT",
    "FTDR",
    "FTI",
@@ -175,7 +176,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-19"
+  "at": "2026-12-22"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -186,7 +187,10 @@
    "ADVB",
    "AFG",
    "AII",
+   "AIT",
+   "ALH",
    "ALX",
+   "AMAT",
    "AMPY",
    "ANF",
    "AOS",
@@ -296,7 +300,6 @@
    "MAMO",
    "MATX",
    "MB",
-   "META",
    "MHO",
    "MKTX",
    "MLI",
@@ -372,7 +375,6 @@
    "TOYO",
    "TRMD",
    "TROW",
-   "TWG",
    "UFPI",
    "UG",
    "UL",
@@ -384,7 +386,6 @@
    "VINP",
    "VLO",
    "WDC",
-   "WSE",
    "WSM",
    "WSO",
    "XNET",
@@ -401,7 +402,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-19"
+  "at": "2026-12-22"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -418,7 +419,6 @@
    "AFG",
    "AFYA",
    "AG",
-   "AGNC",
    "AGX",
    "AHL-PD",
    "AIZ",
@@ -485,6 +485,7 @@
    "CAAP",
    "CALM",
    "CALY",
+   "CAMT",
    "CARG",
    "CASH",
    "CATY",
@@ -552,6 +553,7 @@
    "EG",
    "EMBJ",
    "EMR",
+   "ENS",
    "EOG",
    "EPAM",
    "EPRT",
@@ -581,6 +583,7 @@
    "FIBK",
    "FINV",
    "FITB",
+   "FIVE",
    "FLOC",
    "FMBH",
    "FMS",
@@ -634,6 +637,7 @@
    "ICLR",
    "IDCC",
    "IFS",
+   "IGIC",
    "IIPR",
    "IMAX",
    "IMO",
@@ -646,6 +650,7 @@
    "INVX",
    "IPAR",
    "IRT",
+   "ITRN",
    "IVZ",
    "JLL",
    "JOE",
@@ -659,6 +664,7 @@
    "KMPR",
    "KNSL",
    "KNX",
+   "KODK",
    "KSPI",
    "KSS",
    "KT",
@@ -706,6 +712,7 @@
    "NNN",
    "NOV",
    "NOW",
+   "NSSC",
    "NTB",
    "NTRS",
    "NTST",
@@ -722,7 +729,6 @@
    "OGS",
    "ONB",
    "ONON",
-   "OPLN",
    "OPRA",
    "ORC",
    "ORI",
@@ -798,6 +804,7 @@
    "SHEL",
    "SIG",
    "SIGI",
+   "SII",
    "SKM",
    "SKWD",
    "SKY",
@@ -893,6 +900,6 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-19"
+  "at": "2026-12-22"
  }
 }
