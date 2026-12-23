@@ -176,7 +176,7 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "Quality at a fair price": {
   "query": "Average return on equity 5Years > 20 AND Debt to equity < 0.5 AND Price to earning < 25 AND Price to earning > 0",
@@ -187,7 +187,6 @@
    "ADVB",
    "AFG",
    "AII",
-   "AIT",
    "ALH",
    "ALX",
    "AMAT",
@@ -264,6 +263,7 @@
    "HAFN",
    "HCC",
    "HERE",
+   "HOUR",
    "HRMY",
    "HTLM",
    "HXHX",
@@ -300,6 +300,7 @@
    "MAMO",
    "MATX",
    "MB",
+   "META",
    "MHO",
    "MKTX",
    "MLI",
@@ -402,7 +403,7 @@
    "ZJK",
    "ZTG"
   ],
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "Cheap vs own DCF": {
   "query": "DCF upside > 30 AND Free cash flow last year > 0 AND Debt to equity < 1 AND Market Capitalization > 1000",
@@ -698,7 +699,6 @@
    "MQ",
    "MRP",
    "MRX",
-   "MT",
    "MTG",
    "MU",
    "MUR",
@@ -734,7 +734,6 @@
    "ORI",
    "OSBC",
    "OSCR",
-   "OSK",
    "OVV",
    "PAAS",
    "PARR",
@@ -900,6 +899,6 @@
    "ZTO",
    "ZWS"
   ],
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  }
 }
