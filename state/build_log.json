@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T16:45:40.086Z",
+ "built": "2026-12-25T16:48:11.347Z",
  "listed": 6016,
  "rows": 5165,
  "failed": 717,
@@ -7,7 +7,7 @@
  "history": 6016,
  "factsSnaps": 5882,
  "companySnaps": 5882,
- "minutes": 17,
+ "minutes": 15,
  "dq": {
   "pctOk": {
    "op_income": 93.2,

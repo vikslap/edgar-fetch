@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T16:45:40.086Z",
+ "built": "2026-12-25T16:48:11.347Z",
  "companies": 5165,
  "checks": {
   "op_income": {
@@ -266,7 +266,7 @@
    "companies": 11,
    "sameSign": 0,
    "examples": [
-    "BBVA 2023 gap -13314672 tag 13314672",
+    "BBVA 2023 gap -13322131 tag 13322131",
     "BBAR 2022 gap -227457 tag 227457",
     "TLK 2022 gap -2552000 tag 2552000",
     "GGAL 2022 gap -291473 tag 291473",
@@ -284,7 +284,7 @@
    "examples": [
     "COTY 2024 gap 93600 tag 93600",
     "INGR 2021 gap 71000 tag 71000",
-    "GDS 2021 gap 60701 tag 60701",
+    "GDS 2021 gap 60660 tag 60660",
     "NREF 2023 gap 89471 tag 89471",
     "DFH 2024 gap 21451 tag 21451",
     "FLYX 2023 gap -35525 tag -35525",
@@ -427,8 +427,8 @@
     "GPRK 2023 gap 16820 tag -16820",
     "VLRS 2020 gap -13601 tag 13601",
     "TBBB 2022 gap -13352 tag 13352",
-    "VALN 2023 gap -5969 tag 5970",
-    "ONON 2023 gap 129030 tag -129146"
+    "VALN 2023 gap -5972 tag 5973",
+    "ONON 2023 gap 129253 tag -129369"
    ]
   },
   {
@@ -454,7 +454,7 @@
     "UTMD 2025 gap -2828 tag 2824",
     "CBRE 2021 gap -569000 tag 568000",
     "OPHI 2023 gap -59993 tag 59993",
-    "MAAS 2023 gap 1288 tag 1288",
+    "MAAS 2023 gap 1287 tag 1287",
     "RVSN 2021 gap -2351 tag 2351",
     "CNM 2022 gap 51000 tag 51000"
    ]
@@ -483,7 +483,7 @@
     "EQNR 2021 gap 2080000 tag -2080000",
     "NMG 2022 gap -5493 tag 5493",
     "AMBP 2023 gap 147000 tag -147000",
-    "CDRO 2022 gap -13345 tag 13345",
+    "CDRO 2022 gap -13352 tag 13352",
     "BTDR 2022 gap 4181 tag -4181"
    ]
   },
